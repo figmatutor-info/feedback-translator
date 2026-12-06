@@ -29,7 +29,7 @@ Claude Code, Claude 앱, Codex 등 스킬을 지원하는 AI 도구에서 쓸 �
 
 **한 줄 설치**
 ```bash
-npx skills add bibi-designer-figmapedia/feedback-translator
+npx skills add figmatutor-info/feedback-translator
 ```
 
 **직접 설치**
